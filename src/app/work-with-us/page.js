@@ -14,13 +14,13 @@ export default function WorkWithUsPage() {
           </h1>
           
           <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
-            Ready to start your next project? We'd love to hear about your vision and help bring it to life.
+            Ready to start your next project? We&apos;d love to hear about your vision and help bring it to life.
           </p>
           
           <div className="space-y-6 max-w-lg mx-auto">
             <p className="text-gray-600 dark:text-gray-300">
-              This is a placeholder for the "Work With Us" page. In a complete implementation, 
-              this would include:
+              This is a placeholder for the Work With Us page. In a complete implementation, 
+            this would include:
             </p>
             
             <ul className="text-left space-y-2 text-gray-600 dark:text-gray-300">

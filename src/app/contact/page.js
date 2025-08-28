@@ -129,7 +129,7 @@ export default function ContactPage() {
                 Get in <span className="text-blue-600 dark:text-blue-400">Touch</span>
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl">
-                We'd love to hear from you. Let's create something amazing together.
+                We&apos;d love to hear from you. Let&apos;s create something amazing together.
               </p>
             </div>
             <div className="flex justify-center lg:justify-end">
@@ -158,7 +158,7 @@ export default function ContactPage() {
                 <div className="bg-green-50 dark:bg-green-900/50 border border-green-200 dark:border-green-700 rounded-xl p-6 text-center">
                   <div className="text-green-600 dark:text-green-400 text-5xl mb-4">✅</div>
                   <h3 className="text-lg font-semibold text-green-800 dark:text-green-200 mb-2">Message Sent Successfully!</h3>
-                  <p className="text-green-600 dark:text-green-300">Thank you for reaching out. We'll get back to you within 24 hours.</p>
+                  <p className="text-green-600 dark:text-green-300">Thank you for reaching out. We&apos;ll get back to you within 24 hours.</p>
                   <button 
                     onClick={() => setIsSubmitted(false)}
                     className="mt-4 text-green-600 dark:text-green-400 hover:text-green-800 dark:hover:text-green-200 font-medium"
@@ -395,7 +395,7 @@ export default function ContactPage() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600 to-purple-600">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-            Ready to amplify your story? Let's work together.
+            Ready to amplify your story? Let&apos;s work together.
           </h2>
           <Link 
             href="/work-with-us"

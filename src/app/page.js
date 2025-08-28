@@ -14,7 +14,7 @@ export default function Home() {
     {
       id: 1,
       title: "Cultural Conversations",
-      description: "Aligning culture with your brand's narrative for impactful strategies.",
+      description: "Aligning culture with your brand&apos;s narrative for impactful strategies.",
       icon: "🌍",
       gradient: "from-blue-500 to-cyan-500"
     },
@@ -143,7 +143,7 @@ export default function Home() {
                 Who We <span className="text-purple-600 dark:text-purple-400">Are</span>
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
-                We're a creative agency that believes in the power of small voices and big ideas. We're deeply rooted in culture, 
+                We&apos;re a creative agency that believes in the power of small voices and big ideas. We&apos;re deeply rooted in culture, 
                 committed to learning, and passionate about storytelling. We champion the underdogs and believe that everyone 
                 has a unique perspective to share.
               </p>
@@ -215,7 +215,7 @@ export default function Home() {
               A Glimpse of Our Work
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-              Discover the impact we've made for our clients through strategic creativity.
+              Discover the impact we&apos;ve made for our clients through strategic creativity.
             </p>
           </div>
 
@@ -282,7 +282,7 @@ export default function Home() {
               Ready to amplify your story?
             </h2>
             <p className="text-xl text-purple-100 mb-10 max-w-2xl mx-auto">
-              Let's work together to create something extraordinary that resonates with your audience.
+              Let&apos;s work together to create something extraordinary that resonates with your audience.
             </p>
             <Link 
               href="/contact"

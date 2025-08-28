@@ -7,7 +7,7 @@ export default function ServicesPage() {
     {
       id: 1,
       title: "Cultural Conversations",
-      description: "We delve into the heart of culture, aligning it with your brand's narrative to create impactful strategies.",
+      description: "We delve into the heart of culture, aligning it with your brand&apos;s narrative to create impactful strategies.",
       icon: "🌍",
       imageAlt: "Brand cultural strategy",
       gradient: "from-blue-500 to-cyan-500",
@@ -36,7 +36,7 @@ export default function ServicesPage() {
   const whyChooseUsFeatures = [
     {
       title: "Creative solutions tailored to your brand",
-      description: "Every strategy we develop is uniquely crafted to reflect your brand's personality, values, and goals."
+      description: "Every strategy we develop is uniquely crafted to reflect your brand&apos;s personality, values, and goals."
     },
     {
       title: "Strong foundation in culture and innovation",
@@ -85,7 +85,7 @@ export default function ServicesPage() {
               What We Do Best
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-              Our core services are designed to help your brand connect, grow, and thrive in today's dynamic landscape.
+              Our core services are designed to help your brand connect, grow, and thrive in today&apos;s dynamic landscape.
             </p>
           </div>
 
@@ -234,7 +234,7 @@ export default function ServicesPage() {
             Ready to take your brand to the next level?
           </h2>
           <p className="text-xl text-indigo-100 mb-8 max-w-2xl mx-auto">
-            Let's work together to amplify your voice and create something extraordinary.
+            Let&apos;s work together to amplify your voice and create something extraordinary.
           </p>
           <div className="space-x-4">
             <Link 
@@ -261,7 +261,7 @@ export default function ServicesPage() {
               Dive Deeper Into Our Services
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-              Each service is designed to address specific aspects of your brand's journey and growth.
+              Each service is designed to address specific aspects of your brand&apos;s journey and growth.
             </p>
           </div>
 

@@ -32,7 +32,7 @@ export default function AboutPage() {
                 Welcome to <span className="text-blue-600 dark:text-blue-400 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Shmoll</span>!
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
-                Where small voices echo loud. We're a creative agency that believes in the power of big ideas and authentic connections.
+                Where small voices echo loud. We&apos;re a creative agency that believes in the power of big ideas and authentic connections.
               </p>
             </div>
             
@@ -63,7 +63,7 @@ export default function AboutPage() {
                 Who We Are
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-                We're a creative agency that believes in the power of small voices and big ideas. We're deeply rooted in culture, committed to learning, and passionate about storytelling.
+                We&apos;re a creative agency that believes in the power of small voices and big ideas. We&apos;re deeply rooted in culture, committed to learning, and passionate about storytelling.
               </p>
             </div>
             
@@ -98,7 +98,7 @@ export default function AboutPage() {
                 Our Ethos
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed max-w-4xl mx-auto">
-                We champion the underdogs - the freelancers, the gig economy. We believe that everyone has a unique perspective to share, and we're here to amplify those voices. We're proof that even the smallest voice can make a big impact.
+                We champion the underdogs - the freelancers, the gig economy. We believe that everyone has a unique perspective to share, and we&apos;re here to amplify those voices. We&apos;re proof that even the smallest voice can make a big impact.
               </p>
               <p className="text-sm text-gray-500 dark:text-gray-400">
                 Supporting freelancers
@@ -116,7 +116,7 @@ export default function AboutPage() {
               Our Services
             </h2>
             <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-              We offer comprehensive creative solutions that help businesses and individuals thrive in today's dynamic landscape.
+              We offer comprehensive creative solutions that help businesses and individuals thrive in today&apos;s dynamic landscape.
             </p>
           </div>
           
@@ -159,7 +159,7 @@ export default function AboutPage() {
                 Join Us
               </h2>
               <p className="text-lg text-blue-100 leading-relaxed max-w-4xl mx-auto">
-                We invite you to join us on this exciting journey. Let's create, learn, and grow together. Welcome to Shmoll, where small voices echo loud.
+                We invite you to join us on this exciting journey. Let&apos;s create, learn, and grow together. Welcome to Shmoll, where small voices echo loud.
               </p>
               <div className="pt-4">
                 <button className="px-8 py-4 bg-white text-blue-600 font-semibold rounded-xl hover:bg-blue-50 transition-all duration-200 transform hover:scale-105 shadow-lg hover:shadow-xl">

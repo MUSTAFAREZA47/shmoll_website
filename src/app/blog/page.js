@@ -411,7 +411,7 @@ export default function BlogPage() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600 to-purple-600">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-            Want to work with us? Let's create something together.
+            Want to work with us? Let&apos;s create something together.
           </h2>
           <Link 
             href="/contact"

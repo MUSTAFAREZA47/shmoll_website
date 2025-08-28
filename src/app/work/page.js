@@ -172,7 +172,7 @@ export default function WorkPage() {
                 Our <span className="text-purple-600 dark:text-purple-400">Work</span>
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl">
-                A showcase of the projects and collaborations we're proud of.
+                A showcase of the projects and collaborations we&apos;re proud of.
               </p>
             </div>
             <div className="flex justify-center lg:justify-end">
@@ -288,7 +288,7 @@ export default function WorkPage() {
               What Our Clients Say
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-              Don't just take our word for it. Here's what our clients have to say about working with us.
+              Don&apos;t just take our word for it. Here&apos;s what our clients have to say about working with us.
             </p>
           </div>
 
@@ -311,7 +311,7 @@ export default function WorkPage() {
                       ))}
                     </div>
                     <p className="text-gray-600 dark:text-gray-300 mb-4 italic">
-                      "{testimonial.feedback}"
+                      &ldquo;{testimonial.feedback}&rdquo;
                     </p>
                     <div>
                       <p className="font-semibold text-gray-900 dark:text-white">{testimonial.name}</p>
@@ -331,7 +331,7 @@ export default function WorkPage() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-purple-600 to-blue-600">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-            Have a project in mind? Let's create something extraordinary.
+            Have a project in mind? Let&apos;s create something extraordinary.
           </h2>
           <Link 
             href="/contact"
